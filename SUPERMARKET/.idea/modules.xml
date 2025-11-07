@@ -2,7 +2,10 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Items Details/Items Details.iml" filepath="$PROJECT_DIR$/Items Details/Items Details.iml" />
       <module fileurl="file://$PROJECT_DIR$/SUPERMARKET.iml" filepath="$PROJECT_DIR$/SUPERMARKET.iml" />
+      <module fileurl="file://$PROJECT_DIR$/User Details/User Details.iml" filepath="$PROJECT_DIR$/User Details/User Details.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Users Details/Users Details.iml" filepath="$PROJECT_DIR$/Users Details/Users Details.iml" />
     </modules>
   </component>
 </project>
