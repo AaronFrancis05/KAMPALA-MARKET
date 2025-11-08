@@ -10,5 +10,11 @@ public class Main {
 
         Item itm1 = new Item("Sugar",5,5000);
         Item itm2 = new Item("Bread",4,2500);
+
+        emp1.DisplayUserInfo();
+        System.out.println();
+        cust1.DisplayUserInfo();
+        System.out.println();
+        cust2.DisplayUserInfo();
     }
 }
