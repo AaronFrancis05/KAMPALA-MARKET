@@ -7,5 +7,7 @@
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="Items Details" exported="" />
+    <orderEntry type="module" module-name="Users Details" exported="" />
   </component>
 </module>
