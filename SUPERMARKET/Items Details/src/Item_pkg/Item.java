@@ -12,5 +12,11 @@ public  class Item {
         Price = price;
     }
 
+    public void displayItem(Customer customer){
+        System.out.println("Name:"+Name);
+        System.out.println("Quantity: "+Quantity);
+        System.out.println("Price: "+Price);
+        System.out.println("Purchased By: "+customer.getName());
+    }
 
 }

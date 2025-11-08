@@ -9,5 +9,9 @@ public abstract class User {
         Name = name;
     }
 
+    public String getName() {
+        return Name;
+    }
+
     public abstract void DisplayUserInfo();
 }
