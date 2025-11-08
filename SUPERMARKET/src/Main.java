@@ -16,5 +16,10 @@ public class Main {
         cust1.DisplayUserInfo();
         System.out.println();
         cust2.DisplayUserInfo();
+
+        System.out.println();
+        itm1.displayItem(cust1);
+        System.out.println();
+        itm2.displayItem(cust2);
     }
 }
